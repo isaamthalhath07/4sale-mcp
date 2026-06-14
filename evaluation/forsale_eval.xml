@@ -1,0 +1,48 @@
+<evaluation>
+  <!--
+    Stable, verifiable evals for forsale-mcp. Answers are taxonomy/structural
+    facts (not volatile prices), so they remain stable over time. Each is
+    answerable by composing the server's tools (resolve_category, list_verticals,
+    list_category_children, translate_term, get_seller_profile, ...).
+  -->
+  <qa_pair>
+    <question>On 4Sale, what is the numeric category id of the "Used Cars" category?</question>
+    <answer>2897</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many top-level verticals (top-level categories) does the 4Sale taxonomy have?</question>
+    <answer>14</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the Arabic name of the 4Sale category whose English name is "Used Cars"?</question>
+    <answer>سيارات مستعملة</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Under which top-level vertical (give its numeric id) does the "Mobile Phones & Accessories" category (id 99) sit?</question>
+    <answer>847</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the category id of "Apartment For Rent", a child of the Property For Rent category on 4Sale?</question>
+    <answer>2888</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using the bilingual term translator, what Arabic search term does the English word "iphone" map to on 4Sale?</question>
+    <answer>ايفون</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What category id does the brand "Nissan" resolve to as a leaf under Used Cars on 4Sale?</question>
+    <answer>116</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>In the 4Sale New Cars category, what is the category id for the "BMW" brand?</question>
+    <answer>5005</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>For the verified 4Sale business profile with slug "unlimited-tech-474", what is the owner's numeric user_id?</question>
+    <answer>2349700</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What application identifier prefixes the X-Custom-Authorization signature used by the 4Sale web client?</question>
+    <answer>com.forsale.forsale.web</answer>
+  </qa_pair>
+</evaluation>

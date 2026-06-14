@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.python-version
+# watcher runtime state (keep your watches.json if you want it tracked)
+watch_state.json
